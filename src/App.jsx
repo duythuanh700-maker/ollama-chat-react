@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 
-const OLLAMA_URL = "http://127.0.0.1:11434/api/chat";
+const OLLAMA_URL = "http://localhost:11434/api/chat";
 
 export default function App() {
   const [model, setModel] = useState("qwen2.5:7b");
